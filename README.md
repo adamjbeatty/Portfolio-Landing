@@ -7,6 +7,7 @@
 - <b>Unity and C#</b>
   - [3D turn based strategy game](https://github.com/adamjbeatty/ADIN_SemesterProject_BeattyAdam)
 - <b>HTML</b>
+  - [Work schedule website prototype](https://github.com/adamjbeatty/HTML-Final)
   
 
 
