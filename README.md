@@ -3,15 +3,11 @@
 <h2> Software Development Projects:</h2>
 
 - <b>Godot and Python</b>
-  - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
+  
 - <b>Unity and C#</b>
   - [3D turn based strategy game](https://github.com/adamjbeatty/ADIN_SemesterProject_BeattyAdam)
 - <b>HTML</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-
+  
 
 
 
