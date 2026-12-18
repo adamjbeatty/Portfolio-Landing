@@ -4,9 +4,10 @@
 
 - <b>Godot and Python</b>
   - [2D pixelated platformer](https://github.com/adamjbeatty/mbr-repo)
-  - [Video Demo](https://youtu.be/m-84hyKdsZA)
+  - [YT Video Demo](https://youtu.be/m-84hyKdsZA)
 - <b>Unity and C#</b>
   - [3D turn based strategy game](https://github.com/adamjbeatty/ADIN_SemesterProject_BeattyAdam)
+  - [YT Video Demo]()
 - <b>HTML</b>
   - [Work schedule website prototype](https://github.com/adamjbeatty/HTML-Final)
   
