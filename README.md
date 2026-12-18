@@ -2,7 +2,7 @@
 
 <h2> Software Development Projects:</h2>
 
-- <b>Godot and Python</b>
+- <b>Godot / Python</b>
   - [2D pixelated platformer](https://github.com/adamjbeatty/mbr-repo)
   - [YT Video Demo](https://youtu.be/m-84hyKdsZA)
 - <b>Unity and C#</b>
@@ -12,15 +12,10 @@
   - [Work schedule website prototype](https://github.com/adamjbeatty/HTML-Final)
   
 
+<h2> Digital Art Projects:</h2>
 
+- <b>Game asset creation</b>
 
-<!--
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- <b>Character Design</b>
+
+- <b>Blender Modeling</b>
