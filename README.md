@@ -30,7 +30,7 @@
   </div>
 
   <div>
-    <img src="Port Asset Folder/BanditGif.gif" width = 500 align="top" image-rendering: pixelated;>
+    <img src="Port Asset Folder/BanditGif.gif" width = 500 align="top" image-rendering: crisp-edges;>
   </div>
     
   - <b>Blender Modeling</b>
