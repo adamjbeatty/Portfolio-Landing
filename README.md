@@ -26,4 +26,9 @@
 
 - <b>Character Design</b>
 
+<div class="image-row">
+  <img src="Port Asset Folder/PythonDisplay.png" width="500">
+  <img src="Port Asset Folder/LocustDisplay.png" width="500">
+</div>
+
 - <b>Blender Modeling</b>
