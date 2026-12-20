@@ -4,7 +4,19 @@
   <link rel="stylesheet" href="styles.css">
 
   <style>
+    .image-row {
+      display: flex;
+      min-height: 100;
+      gap: 15px;
+      align-items: center; 
+    }
     
+    .image-row img {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      border: 5px solid red;
+    }
   </style>
 </head>
   
