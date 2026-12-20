@@ -16,6 +16,9 @@
       height: auto;
       border: 5px solid red;
     }
+    h1 {
+      color: navy;
+    }
   </style>
 </head>
   
