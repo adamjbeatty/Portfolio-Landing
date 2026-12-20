@@ -13,7 +13,8 @@
 <h2> Digital Art Projects:</h2>
 
 - <b>Game asset creation</b>
-<img src="Port Asset Folder/MKSpriteSheet.png" alt="Description of the image" width="500"><img src="Port Asset Folder/MBRDisplaySprites.png" alt="Description of the image" width="500">
+<img src="Port Asset Folder/MKSpriteSheet.png" alt="Description of the image" width="500">
+<img src="Port Asset Folder/MBRDisplaySprites.png" alt="Description of the image" width="500">
 - <b>Character Design</b>
 
 - <b>Blender Modeling</b>
