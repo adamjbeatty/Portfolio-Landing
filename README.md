@@ -6,7 +6,7 @@
     .image-row {
       display: flex;
       min-height: 100;
-      gap: 15px;
+      gap: 150px;
       align-items: center; 
     }
     
