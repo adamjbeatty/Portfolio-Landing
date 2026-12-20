@@ -1,5 +1,5 @@
 <head>
-  <link rel="stylesheet" href="Styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
