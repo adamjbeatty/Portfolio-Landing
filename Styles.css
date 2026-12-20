@@ -1,7 +1,7 @@
 .image-row {
   display: flex;       
   gap: 15px;           
-  align-items: top; 
+  align-items: center; 
 }
 
 .image-row img {
