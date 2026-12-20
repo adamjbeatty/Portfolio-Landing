@@ -21,16 +21,12 @@
     <img src="Port Asset Folder/MKSpriteSheet.png" width = 500 align="top">
     <img src="Port Asset Folder/MBRDisplaySprites.png" width = 500 align="top">
   </div>
-  
-  <div>
-  </div>
     
   - <b>Character Design</b>
     
   <div>
     <img src="Port Asset Folder/PythonDisplay.png" width = 500 align="top">
     <img src="Port Asset Folder/LocustDisplay.png" width = 500 align="top">
-    <img src="Port Asset Folder/BanditGif.gif" width = 500 align="top">
   </div>
 
   <div>
