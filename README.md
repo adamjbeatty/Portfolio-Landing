@@ -19,23 +19,23 @@
 
   <section style="background-color: #eaf4ff;">
     <div>
-      <img src="Port Asset Folder/MKSpriteSheet.png" width = 400 align="top">
-      <img src="Port Asset Folder/MBRDisplaySprites.png" width = 400 align="top">
+      <img src="Port Asset Folder/MKSpriteSheet.png" width = 50vw align="top">
+      <img src="Port Asset Folder/MBRDisplaySprites.png" width = 50vw align="top">
     </div>
     <div>
-      <img src="Port Asset Folder/MKAttack.gif" width = 400 align="top">
-      <img src="Port Asset Folder/MKIdle.gif" width = 400 align="top">
+      <img src="Port Asset Folder/MKAttack.gif" width = 50vw align="top">
+      <img src="Port Asset Folder/MKIdle.gif" width = 50vw align="top">
     </div>
     <div>
-      <img src="Port Asset Folder/MKDeath.gif" width = 400 align="top">
+      <img src="Port Asset Folder/MKDeath.gif" width = 50vw align="top">
     </div>
   </section>
     
   - <b>Character Design</b>
     
   <div>
-    <img src="Port Asset Folder/BanditGif.gif" width = 400 align="top" image-rendering: crisp-edges;>
-    <img src="Port Asset Folder/PythonDisplay.png" width = 400 align="top">
+    <img src="Port Asset Folder/BanditGif.gif" width = 50vw align="top" image-rendering: crisp-edges;>
+    <img src="Port Asset Folder/PythonDisplay.png" width = 50vw align="top">
   </div>
 
   <div>
