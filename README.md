@@ -11,7 +11,7 @@
     }
     
     .image-row img {
-      width: 100%;
+      width: 45%;
       max-width: 300px;
       height: auto;
       border: 5px solid red;
