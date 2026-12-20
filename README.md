@@ -20,8 +20,8 @@
 - <b>Game asset creation</b>
 
 <div class="image-row">
-  <img src="Port Asset Folder/MKSpriteSheet.png" alt="Description of the image" width="500">
-  <img src="Port Asset Folder/MBRDisplaySprites.png" alt="Description of the image" width="500">
+  <img src="Port Asset Folder/MKSpriteSheet.png" width="500">
+  <img src="Port Asset Folder/MBRDisplaySprites.png" width="500">
 </div>
 
 - <b>Character Design</b>
