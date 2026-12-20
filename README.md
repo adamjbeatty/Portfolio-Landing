@@ -1,3 +1,8 @@
+<head>
+  <link rel="stylesheet" href="Styles.css">
+</head>
+
+
 <h1>Adam Beatty
 
 <h2> Software Development Projects:</h2>
@@ -13,8 +18,12 @@
 <h2> Digital Art Projects:</h2>
 
 - <b>Game asset creation</b>
-<img src="Port Asset Folder/MKSpriteSheet.png" alt="Description of the image" width="500">
-<img src="Port Asset Folder/MBRDisplaySprites.png" alt="Description of the image" width="500">
+
+<div class="image-row">
+  <img src="Port Asset Folder/MKSpriteSheet.png" alt="Description of the image" width="500">
+  <img src="Port Asset Folder/MBRDisplaySprites.png" alt="Description of the image" width="500">
+</div>
+
 - <b>Character Design</b>
 
 - <b>Blender Modeling</b>
