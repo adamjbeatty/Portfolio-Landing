@@ -1,6 +1,6 @@
 .image-row {
   display: flex;
-  min-height: 500vh
+  min-height: 1000vh;
   gap: 15px;
   align-items: center; 
 }
