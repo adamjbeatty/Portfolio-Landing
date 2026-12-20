@@ -6,7 +6,7 @@
 }
 
 .image-row img {
-  width: 5%;
+  width: 100%;
   max-width: 300px;
   height: auto;
 }
