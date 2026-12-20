@@ -26,11 +26,11 @@
     
   <div>
     <img src="Port Asset Folder/PythonDisplay.png" width = 400 align="top">
-    <img src="Port Asset Folder/LocustDisplay.png" width = 400 align="top">
+    <img src="Port Asset Folder/BanditGif.gif" width = 400 align="top" image-rendering: crisp-edges;>
   </div>
 
   <div>
-    <img src="Port Asset Folder/BanditGif.gif" width = 400 align="top" image-rendering: crisp-edges;>
+    <img src="Port Asset Folder/LocustDisplay.png" width = 400 align="top">
   </div>
     
   - <b>Blender Modeling</b>
