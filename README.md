@@ -1,25 +1,5 @@
 <!DOCTYPE html>
 <html>
-<head>
-  <style>
-    .row {
-      display: flex;
-      min-height: 100;
-      gap: 150px;
-      align-items: center; 
-    }
-    .row img {
-      width: 45%;
-      max-width: 300px;
-      height: auto;
-      border: 5px solid red;
-    }
-    h1 {
-      color: navy;
-    }
-  </style>
-</head>
-  
 <body>
   <h1>Adam Beatty</h1>
     
@@ -37,16 +17,24 @@
     
   - <b>Game asset creation</b>
     
-  <div class="row">
-    <img src="Port Asset Folder/MKSpriteSheet.png">
-    <img src="Port Asset Folder/MBRDisplaySprites.png">
+  <div>
+    <img src="Port Asset Folder/MKSpriteSheet.png" width = 500 align="top">
+    <img src="Port Asset Folder/MBRDisplaySprites.png" width = 500 align="top">
+  </div>
+  
+  <div>
   </div>
     
   - <b>Character Design</b>
     
-  <div class="row">
-    <img src="Port Asset Folder/PythonDisplay.png">
-    <img src="Port Asset Folder/LocustDisplay.png">
+  <div>
+    <img src="Port Asset Folder/PythonDisplay.png" width = 500 align="top">
+    <img src="Port Asset Folder/LocustDisplay.png" width = 500 align="top">
+    <img src="Port Asset Folder/BanditGif.gif" width = 500 align="top">
+  </div>
+
+  <div>
+    <img src="Port Asset Folder/BanditGif.gif" width = 500 align="top">
   </div>
     
   - <b>Blender Modeling</b>
