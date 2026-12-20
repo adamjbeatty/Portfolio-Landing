@@ -21,6 +21,11 @@
     <img src="Port Asset Folder/MKSpriteSheet.png" width = 400 align="top">
     <img src="Port Asset Folder/MBRDisplaySprites.png" width = 400 align="top">
   </div>
+
+  <div>
+    <img src="Port Asset Folder/MKAttack.gif" width = 400 align="top">
+    <img src="Port Asset Folder/MKIdle.gif" width = 400 align="top">
+  </div>
     
   - <b>Character Design</b>
     
