@@ -1,16 +1,14 @@
 <!DOCTYPE html>
 <html>
 <head>
-
   <style>
-    .image-row {
+    .row {
       display: flex;
       min-height: 100;
       gap: 150px;
       align-items: center; 
     }
-    
-    .image-row img {
+    .row img {
       width: 45%;
       max-width: 300px;
       height: auto;
@@ -39,14 +37,14 @@
     
   - <b>Game asset creation</b>
     
-  <div class="image-row">
+  <div class="row">
     <img src="Port Asset Folder/MKSpriteSheet.png">
     <img src="Port Asset Folder/MBRDisplaySprites.png">
   </div>
     
   - <b>Character Design</b>
     
-  <div class="image-row">
+  <div class="row">
     <img src="Port Asset Folder/PythonDisplay.png">
     <img src="Port Asset Folder/LocustDisplay.png">
   </div>
