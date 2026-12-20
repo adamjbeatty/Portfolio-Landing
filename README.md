@@ -18,15 +18,15 @@
   - <b>Game asset creation</b>
     
   <div>
-    <img src="Port Asset Folder/MKSpriteSheet.png" width = 500 align="top">
-    <img src="Port Asset Folder/MBRDisplaySprites.png" width = 500 align="top">
+    <img src="Port Asset Folder/MKSpriteSheet.png" width = 300 align="top">
+    <img src="Port Asset Folder/MBRDisplaySprites.png" width = 300 align="top">
   </div>
     
   - <b>Character Design</b>
     
   <div>
-    <img src="Port Asset Folder/PythonDisplay.png" width = 500 align="top">
-    <img src="Port Asset Folder/LocustDisplay.png" width = 500 align="top">
+    <img src="Port Asset Folder/PythonDisplay.png" width = 300 align="top">
+    <img src="Port Asset Folder/LocustDisplay.png" width = 300 align="top">
   </div>
 
   <div>
