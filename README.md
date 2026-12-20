@@ -16,16 +16,20 @@
   <h2> Digital Art Projects:</h2>
     
   - <b>Game asset creation</b>
-    
-  <div>
-    <img src="Port Asset Folder/MKSpriteSheet.png" width = 400 align="top">
-    <img src="Port Asset Folder/MBRDisplaySprites.png" width = 400 align="top">
-  </div>
 
-  <div>
-    <img src="Port Asset Folder/MKAttack.gif" width = 400 align="top">
-    <img src="Port Asset Folder/MKIdle.gif" width = 400 align="top">
-  </div>
+  <section style="background-color: #eaf4ff;">
+    <div>
+      <img src="Port Asset Folder/MKSpriteSheet.png" width = 400 align="top">
+      <img src="Port Asset Folder/MBRDisplaySprites.png" width = 400 align="top">
+    </div>
+    <div>
+      <img src="Port Asset Folder/MKAttack.gif" width = 400 align="top">
+      <img src="Port Asset Folder/MKIdle.gif" width = 400 align="top">
+    </div>
+    <div>
+      <img src="Port Asset Folder/MKDeath.gif" width = 400 align="top">
+    </div>
+  </section>
     
   - <b>Character Design</b>
     
