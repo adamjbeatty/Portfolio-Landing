@@ -37,15 +37,15 @@
   - <b>Game asset creation</b>
     
   <div class="image-row">
-    <img src="Port Asset Folder/MKSpriteSheet.png" width="500">
-    <img src="Port Asset Folder/MBRDisplaySprites.png" width="500">
+    <img src="Port Asset Folder/MKSpriteSheet.png">
+    <img src="Port Asset Folder/MBRDisplaySprites.png">
   </div>
     
   - <b>Character Design</b>
     
   <div class="image-row">
-    <img src="Port Asset Folder/PythonDisplay.png" width="500">
-    <img src="Port Asset Folder/LocustDisplay.png" width="500">
+    <img src="Port Asset Folder/PythonDisplay.png">
+    <img src="Port Asset Folder/LocustDisplay.png">
   </div>
     
   - <b>Blender Modeling</b>
