@@ -1,4 +1,5 @@
-<h1>Game asset creation</h1>
+<h1>Art Projects</h1>
+- <b>Game asset creation</b>
   <p></p>
 
   <section style="background-color: #eaf4ff;">
