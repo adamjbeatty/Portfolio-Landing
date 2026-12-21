@@ -3,7 +3,7 @@
 <body>
   <h1>Adam Beatty</h1>
     
-  <h2>Software Development Projects:</h2>
+  [Software Development Projects:](Programming.md)
     
   - <b>Godot / Python</b>
     - [2D pixelated platformer](https://github.com/adamjbeatty/mbr-repo) // [Video](https://youtu.be/m-84hyKdsZA)
@@ -12,8 +12,7 @@
   - <b>HTML</b>
     - [Work schedule website prototype](https://github.com/adamjbeatty/HTML-Final)
       
-  <p><br><br><br><br><br><br><br><br></p>
-  <h2> Digital Art Projects:</h2>
+  [Digital Art Projects:](Art.md)
 
   - <b>Game asset creation</b>
   <p></p>
