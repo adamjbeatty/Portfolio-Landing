@@ -3,9 +3,7 @@
 <body>
   <h1>Adam Beatty</h1>
     
-  <h2><a href=“./Programming.md”>Software Development Projects:</h2>
-
-  [link](Programming.md)
+  [<h2>Software Development Projects:</h2>](Programming.md)
     
   - <b>Godot / Python</b>
     - [2D pixelated platformer](https://github.com/adamjbeatty/mbr-repo) // [Video](https://youtu.be/m-84hyKdsZA)
